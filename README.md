@@ -2,49 +2,49 @@
 
 <h1 align="center">Warhammer Survivors Trainer</h1>
 
-<h2 align="center"><a href="https://github.com/matcarfer/warhammer-survivors-trainer/releases/download/v1.3.5/WarhammerSurvivors-v2.1.4-Trainer-v1.3.5.exe">⬇ Descargar EXE</a></h2>
+<h2 align="center"><a href="https://github.com/matcarfer/warhammer-survivors-trainer/releases/download/v1.3.5/WarhammerSurvivors-v2.1.4-Trainer-v1.3.5.exe">⬇ Download EXE</a></h2>
 
 <p align="center">
-  <b>Español</b> · <a href="README.en.md">English</a><br><br>
-11 trucos con atajos F1 a F11. En español e inglés, sin instalar.<br>
-<b>Para la versión 2.1.4 de GOG (64 bits). Compatible con Windows 10 y 11.</b>
+  <b>English</b> · <a href="README.es.md">Español</a><br><br>
+11 cheats with F1 to F11 shortcuts. In English and Spanish, no install.<br>
+<b>For GOG version 2.1.4 (64-bit). Compatible with Windows 10 and 11.</b>
 </p>
 
 <p align="center">
-  <img src="docs/ventana.png" width="90%" alt="Warhammer Survivors Trainer">
+  <img src="docs/window.png" width="90%" alt="Warhammer Survivors Trainer">
 </p>
 
-**Cómo se usa:** abrilo antes o después del juego y activá los trucos, o apretá F1 a F11. Al cerrarlo, el juego vuelve a la normalidad. Hacé una copia de tu partida antes.
+**How to use:** open it before or after the game and switch the cheats on, or press F1 to F11. Closing it returns the game to normal. Back up your save first.
 
-<details><summary>Trucos</summary>
+<details><summary>Cheats</summary>
 
-| Tecla | Truco |
+| Key | Cheat |
 |---|---|
-| F1 | Modo Dios |
-| F2 | Vida Fija |
-| F3 | Revivir Gratis |
-| F4 | Daño de Armas |
-| F5 | Área de Armas |
-| F6 | Cadencia |
-| F7 | Experiencia Extra |
-| F8 | Suerte Fija |
-| F9 | Re-rolls y Descartes Gratis |
-| F10 | Velocidad |
-| F11 | Editor de Monedas |
+| F1 | God Mode |
+| F2 | Health Lock |
+| F3 | Keep Revives |
+| F4 | Weapon Damage |
+| F5 | Weapon Area |
+| F6 | Fire Rate |
+| F7 | XP Boost |
+| F8 | Luck Override |
+| F9 | Free Rerolls & Banishes |
+| F10 | Move Speed |
+| F11 | Coin Editor |
 
 </details>
 
-<details><summary>Si Windows o el antivirus avisa</summary>
+<details><summary>If Windows or the antivirus warns you</summary>
 
-No está firmado. Elegí **Más información → Ejecutar de todas formas**. Algunos antivirus marcan todos los trainers porque modifican la memoria de otro programa: mirá el informe de VirusTotal.
+It is not code-signed. Choose **More info → Run anyway**. Some antivirus engines flag every trainer because it changes another program's memory: see the VirusTotal report.
 
 </details>
 
 <p align="center">
   <a href="https://cafecito.app/matcarfer">☕ Cafecito</a> · <a href="https://ko-fi.com/matcarfer">☕ Ko-fi</a> · <a href="https://www.patreon.com/matcarfer">❤ Patreon</a><br>
-  <a href="https://github.com/matcarfer/biblioteca-gaming">📚 Biblioteca gaming</a>
+  <a href="https://github.com/matcarfer/biblioteca-gaming">📚 Gaming library</a>
 </p>
 
 ---
 
-<sub>Herramienta no oficial hecha por un fan, sin relación con los creadores del juego. Gratis, de código cerrado. No redistribuir: compartí este link. Sin garantía. <a href="LICENSE">Licencia</a> · <a href="https://www.virustotal.com/gui/file/a5260dfe9b0755f482392ffd0f717edcc72a131090fc49014e5ced19799e4def">VirusTotal</a></sub>
+<sub>Unofficial fan-made tool, not affiliated with the makers of the game. Free, closed source. Do not redistribute: share this link. No warranty. <a href="LICENSE.en">License</a> · <a href="https://www.virustotal.com/gui/file/a5260dfe9b0755f482392ffd0f717edcc72a131090fc49014e5ced19799e4def">VirusTotal</a></sub>
