@@ -2,12 +2,13 @@
 
 <h1 align="center">Warhammer Survivors Trainer</h1>
 
-<h2 align="center"><a href="https://github.com/matcarfer/warhammer-survivors-trainer/releases/download/v1.3.5/WarhammerSurvivors-v2.1.4-Trainer-v1.3.5.exe">⬇ Download EXE</a></h2>
+<h2 align="center"><a href="https://github.com/matcarfer/warhammer-survivors-trainer/releases/download/v1.4.0/WarhammerSurvivors-v3.0.1-Trainer-v1.4.0.exe">⬇ Download EXE</a></h2>
 
 <p align="center">
   <b>English</b> · <a href="README.es.md">Español</a><br><br>
 11 cheats with F1 to F11 shortcuts. In English and Spanish, no install.<br>
-<b>For GOG version 2.1.4 (64-bit). Compatible with Windows 10 and 11.</b>
+<b>For GOG version 3.0.1 (64-bit). Compatible with Windows 10 and 11.</b><br>
+<sub>Still on game version 2.1.4? Use <a href="https://github.com/matcarfer/warhammer-survivors-trainer/releases/tag/v1.3.5">trainer v1.3.5</a>.</sub>
 </p>
 
 <p align="center">
@@ -36,15 +37,15 @@
 
 <details><summary>If Windows or the antivirus warns you</summary>
 
-It is not code-signed. Choose **More info → Run anyway**. Some antivirus engines flag every trainer because it changes another program's memory: see the VirusTotal report.
+It is not code-signed. Choose **More info → Run anyway**. Some antivirus engines flag every trainer because it changes another program's memory.
 
 </details>
 
 <p align="center">
-  <a href="https://cafecito.app/matcarfer">☕ Cafecito</a> · <a href="https://ko-fi.com/matcarfer">☕ Ko-fi</a> · <a href="https://www.patreon.com/matcarfer">❤ Patreon</a><br>
+  <a href="https://cafecito.app/matcarfer">☕ Cafecito</a> · <a href="https://link.mercadopago.com.ar/matcarfer">💙 Mercado Pago</a> · <a href="https://ko-fi.com/matcarfer">☕ Ko-fi</a> · <a href="https://www.patreon.com/matcarfer">❤ Patreon</a> · <a href="https://github.com/sponsors/matcarfer">💖 GitHub Sponsors</a><br>
   <a href="https://github.com/matcarfer/biblioteca-gaming">📚 Gaming library</a>
 </p>
 
 ---
 
-<sub>Unofficial fan-made tool, not affiliated with the makers of the game. Free, closed source. Do not redistribute: share this link. No warranty. <a href="LICENSE.en">License</a> · <a href="https://www.virustotal.com/gui/file/a5260dfe9b0755f482392ffd0f717edcc72a131090fc49014e5ced19799e4def">VirusTotal</a></sub>
+<sub>Unofficial fan-made tool, not affiliated with the makers of the game. Free, closed source. Do not redistribute: share this link. No warranty. <a href="LICENSE.en">License</a></sub>
